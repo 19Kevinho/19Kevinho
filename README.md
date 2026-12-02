@@ -62,12 +62,12 @@ A collection of 3D CAD models, mechanical assemblies, parametric designs, motion
     </td>
   </tr>
   <tr>
+    <td></td>
     <td align="center">
       <strong>CSWA</strong><br>
       <sub>Certificate ID: C-YU9J4RTCD6</sub><br><br>
       <img src="SOLIDWORKS%20DESIGN%20-%20ASSOCIATE.png" width="250">
     </td>
-    <td></td>
   </tr>
 </table>
 

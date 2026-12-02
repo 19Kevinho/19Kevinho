@@ -36,6 +36,9 @@ A collection of 3D CAD models, mechanical assemblies, parametric designs, motion
 
 ### SOLIDWORKS | Dassault Systèmes
 
+
+### SOLIDWORKS | Dassault Systèmes
+
 <table>
   <tr>
     <td align="center">
@@ -48,6 +51,7 @@ A collection of 3D CAD models, mechanical assemblies, parametric designs, motion
       <sub>Certificate ID: C-PZ8T2EUDY4</sub><br><br>
       <img src="SOLIDWORKS%20DESIGN%20-%20PROFESSIONAL.png" width="250">
     </td>
+    <td></td>
   </tr>
   <tr>
     <td align="center">
@@ -60,9 +64,6 @@ A collection of 3D CAD models, mechanical assemblies, parametric designs, motion
       <sub>Certificate ID: C-KEU5HGD24F</sub><br><br>
       <img src="PROFESSIONAL%20-%20WELDMENTS.png" width="250">
     </td>
-  </tr>
-  <tr>
-    <td></td>
     <td align="center">
       <strong>CSWA</strong><br>
       <sub>Certificate ID: C-YU9J4RTCD6</sub><br><br>
@@ -70,6 +71,7 @@ A collection of 3D CAD models, mechanical assemblies, parametric designs, motion
     </td>
   </tr>
 </table>
+
 
 
 ### Massachusetts Institute of Technology | MIT xPRO
